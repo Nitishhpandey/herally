@@ -76,6 +76,11 @@ This promotes privacy, trust, and confidentiality.
 ---
 
 ## 📸 Output (Screenshots)
+<img width="2438" height="3882" alt="localhost_5173_ (1)" src="https://github.com/user-attachments/assets/c2108d43-61e2-414d-844c-7da61195685b" />
+<img width="2438" height="1854" alt="localhost_5173_ (2)" src="https://github.com/user-attachments/assets/8df66adc-536d-44f7-b176-7c83d92d78eb" />
+<img width="2438" height="4646" alt="localhost_5173_ (3)" src="https://github.com/user-attachments/assets/234aecd2-5894-4216-8524-00f9e5bb812f" />
+<img width="2438" height="4548" alt="localhost_5173_ (4)" src="https://github.com/user-attachments/assets/069f13a6-4c4a-4952-b5fa-3476e985fd33" />
+
 Screenshots include:
 - Home Page  
 - User Sign-Up / Sign-In  
